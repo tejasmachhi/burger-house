@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Burger House serves handcrafted, premium burgers with bold flavors. Order now, explore our menu, and book your table." />
+    <meta name="theme-color" content="#e63946" />
+    <title>Burger House</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+  </head>
+  <body> 
+    <div class="main">
+      <header>
+        <div class="logo">
+      <h1 class="brand-name">Burger House</h1>
+        </div>
+        <nav class="navbar">
+          <ul>
+            <li class="nav-links"><a href="#home" class="active">Home</a></li>
+            <li class="nav-links"><a href="#menu">Menu</a></li>
+            <li class="nav-links"><a href="#products">Sides &amp; Drinks</a></li>
+            <li class="nav-links"><a href="#outlets">Outlets</a></li>
+            <li class="nav-links"><a href="#reviews">Reviews</a></li>
+            <li class="nav-links"><a href="#contact">Contact Us</a></li>
+          </ul>
+        </nav>
+        <div class="hamburger" id="hamburger-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </header>
+      <section class="hero" id="home">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="hero-content">
+          <span class="hero-eyebrow"><i class="fas fa-fire"></i> Handcrafted Fresh Daily</span>
+          <h1>Delicious Burgers, <span>Legendary Taste</span></h1>
+          <p>Inspired by the world's best burger brands, we serve up juicy, handcrafted burgers with fresh ingredients and bold flavors. Gather your crew and taste the difference!</p>
+          <div class="hero-actions">
+            <a href="#menu" class="hero-cta">Order Now <i class="fas fa-arrow-right"></i></a>
+            <a href="#contact" class="hero-cta-secondary">Book a Table</a>
+          </div>
+          <div class="hero-stats">
+            <span><i class="fas fa-star"></i> 4.9 Rated</span>
+            <span><i class="fas fa-map-marker-alt"></i> 4 Gujarat Outlets</span>
+            <span><i class="fas fa-bolt"></i> 25 min Delivery</span>
+          </div>
+        </div>
+      </section>
+      <section class="features" id="menu">
+        <!-- Low-opacity decorative background objects -->
+        <div class="bg-decor" aria-hidden="true">
+          <span class="bg-watermark wm-top">CRAFTED</span>
+          <span class="bg-watermark wm-bottom">BURGERS</span>
+          <svg class="bg-obj obj-1" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 54C18 32 37 18 60 18C83 18 102 32 102 54H18Z"/>
+            <rect x="14" y="62" width="92" height="10" rx="5"/>
+            <path d="M16 79C26 84 36 74 46 79C56 84 66 74 76 79C86 84 96 74 104 79"/>
+            <path d="M20 88H100C100 97 92 102 84 102H36C28 102 20 97 20 88Z"/>
+            <circle cx="44" cy="34" r="2.2" fill="currentColor" stroke="none"/>
+            <circle cx="62" cy="29" r="2.2" fill="currentColor" stroke="none"/>
+            <circle cx="78" cy="36" r="2.2" fill="currentColor" stroke="none"/>
+            <circle cx="52" cy="43" r="2.2" fill="currentColor" stroke="none"/>
+            <circle cx="70" cy="44" r="2.2" fill="currentColor" stroke="none"/>
+          </svg>
+          <svg class="bg-obj obj-2" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="50" cy="50" r="38" stroke-dasharray="6 8"/>
+            <circle cx="50" cy="50" r="22"/>
+            <path d="M50 18V26M50 74V82M18 50H26M74 50H82"/>
+          </svg>
+          <svg class="bg-obj obj-3" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M50 10L58 42L90 50L58 58L50 90L42 58L10 50L42 42L50 10Z"/>
+          </svg>
+          <div class="bg-glow glow-1"></div>
+          <div class="bg-glow glow-2"></div>
+        </div>
+
+        <div class="section-header compact">
+          <span class="tag">Featured Picks</span>
+          <h2>Signature Creations</h2>
+          <p>Handcrafted daily with toasted brioche buns, crisp farm-fresh greens, and our bold house-made sauces.</p>
+        </div>
+
+        <div class="feature-showcase">
+          <!-- Spotlight Featured Card -->
+          <article class="feature-card spotlight">
+            <div class="feature-media">
+              <img src="assets/img/burger-2.avif" alt="Stacked Green Goodness Burger" loading="lazy" decoding="async">
+              <span class="card-badge badge-gold">Best Seller</span>
+            </div>
+            <div class="feature-body">
+              <div class="feature-meta">
+                <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+                <span class="prep-time"><i class="far fa-clock"></i> 12 min</span>
+              </div>
+              <h3>Stacked Green Goodness</h3>
+              <p>Char-grilled patty layered with crisp lettuce, pickled jalapeños, shaved onion, and molten cheddar sauce.</p>
+              <div class="feature-footer">
+                <span class="price">$11.99</span>
+                <a href="#burgers" class="card-action">Order Now <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Side Column Cards -->
+          <div class="feature-stack">
+            <article class="feature-card horizontal">
+              <div class="feature-media">
+                <img src="assets/img/Simple-Veg-Delight.jpg" alt="Simple Veg Delight Burger" loading="lazy" decoding="async">
+                <span class="card-badge badge-green">Pure Veg</span>
+              </div>
+              <div class="feature-body">
+                <div class="feature-meta">
+                  <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+                  <span class="price">$9.49</span>
+                </div>
+                <h3>Simple Veg Delight</h3>
+                <p>Crispy herb patty topped with red onion, juicy tomato, melted cheese, and garden lettuce.</p>
+                <a href="#burgers" class="card-link">Try it today <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </article>
+
+            <article class="feature-card horizontal">
+              <div class="feature-media">
+                <img src="assets/img/veg-delight.PNG" alt="Fresh & Healthy Burger" loading="lazy" decoding="async">
+                <span class="card-badge badge-red">Chef's Pick</span>
+              </div>
+              <div class="feature-body">
+                <div class="feature-meta">
+                  <span class="rating"><i class="fas fa-star"></i> 4.7</span>
+                  <span class="price">$10.29</span>
+                </div>
+                <h3>Fresh &amp; Healthy</h3>
+                <p>Sesame-seed bun loaded with crunchy greens, roasted bell peppers, and zesty garlic aioli.</p>
+                <a href="#burgers" class="card-link">Try it today <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      
+      
+      
+      <section class="choose-enjoy" id="burgers">
+        <!-- Low-opacity decorative background objects -->
+        <div class="bg-decor" aria-hidden="true">
+          <span class="bg-watermark wm-right">MENU</span>
+          <svg class="bg-obj obj-4" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="24" y="46" width="72" height="54" rx="10"/>
+            <path d="M36 46L30 22M48 46L46 16M60 46V14M72 46L74 16M84 46L90 22"/>
+            <line x1="24" y1="68" x2="96" y2="68" stroke-dasharray="5 5"/>
+          </svg>
+        </div>
+
+        <div class="section-header">
+          <span class="tag">Always Tasty Burger</span>
+          <h2>Choose &amp; Enjoy</h2>
+          <p>We craft signature burgers that blend premium ingredients with culinary creativity, delivering an unforgettable taste experience in every bite.</p>
+        </div>
+        <div class="burger-grid">
+          <article class="burger-item">
+            <div class="burger-img">
+              <img src="https://as1.ftcdn.net/jpg/02/84/57/30/1000_F_284573041_bSjTuUemABfNt9Bbw9XUzS7773Xy0vSR.webp" alt="Veggie Cheese Burger" loading="lazy">
+              <span class="card-badge badge-green">Veg</span>
+            </div>
+            <div class="burger-info">
+              <div class="item-top">
+                <h3>Veggie Cheese Burger</h3>
+                <span class="price">$8.99</span>
+              </div>
+              <p>Grilled veggie patty topped with cheddar cheese, crisp lettuce, tomato, and tangy house sauce.</p>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </article>
+      
+          <article class="burger-item">
+            <div class="burger-img">
+              <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600&h=450&fit=crop" alt="Crispy Paneer Burger" loading="lazy">
+              <span class="card-badge badge-gold">Popular</span>
+            </div>
+            <div class="burger-info">
+              <div class="item-top">
+                <h3>Crispy Paneer Burger</h3>
+                <span class="price">$10.49</span>
+              </div>
+              <p>Golden-fried paneer slab with creamy mayo, fresh lettuce, and crunchy pickles.</p>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </article>
+      
+          <article class="burger-item">
+            <div class="burger-img">
+              <img src="https://as2.ftcdn.net/jpg/01/69/56/95/1000_F_169569546_zaLG8x4tyIu3SDn1jYWXThVpMjCEbn8Q.webp" alt="Spicy Bean Burger" loading="lazy">
+              <span class="card-badge badge-red">Spicy</span>
+            </div>
+            <div class="burger-info">
+              <div class="item-top">
+                <h3>Spicy Bean Burger</h3>
+                <span class="price">$9.79</span>
+              </div>
+              <p>Smoky black bean patty with jalapeños, caramelized onions, and chipotle mayo.</p>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </article>
+
+          <article class="burger-item">
+            <div class="burger-img">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=450&fit=crop" alt="Classic Double Smash Burger" loading="lazy">
+              <span class="card-badge badge-gold">New</span>
+            </div>
+            <div class="burger-info">
+              <div class="item-top">
+                <h3>Double Smash Melt</h3>
+                <span class="price">$12.99</span>
+              </div>
+              <p>Double seared patties with melted American cheese, grilled onions, and signature smash sauce.</p>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </article>
+
+          <article class="burger-item">
+            <div class="burger-img">
+              <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&h=450&fit=crop" alt="BBQ Crispy Crunch Burger" loading="lazy">
+              <span class="card-badge badge-red">Smoky</span>
+            </div>
+            <div class="burger-info">
+              <div class="item-top">
+                <h3>BBQ Crispy Crunch</h3>
+                <span class="price">$11.49</span>
+              </div>
+              <p>Crunchy seasoned patty glazed with hickory BBQ sauce, onion rings, and smoky cheddar.</p>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </article>
+
+          <article class="burger-item">
+            <div class="burger-img">
+              <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600&h=450&fit=crop" alt="Truffle Mushroom Burger" loading="lazy">
+              <span class="card-badge badge-green">Chef's Pick</span>
+            </div>
+            <div class="burger-info">
+              <div class="item-top">
+                <h3>Mushroom Swiss Melt</h3>
+                <span class="price">$12.29</span>
+              </div>
+              <p>Sautéed garlic mushrooms layered over Swiss cheese and truffle herb mayo on toasted brioche.</p>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="more-products" id="products">
+        <div class="bg-decor" aria-hidden="true">
+          <span class="bg-watermark wm-center">SIDES &amp; SHAKES</span>
+          <svg class="bg-obj obj-5" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M30 34H70L64 88H36L30 34Z"/>
+            <path d="M24 34H76"/>
+            <path d="M52 34L62 12H74"/>
+          </svg>
+        </div>
+
+        <div class="section-header">
+          <span class="tag">More From Kitchen</span>
+          <h2>Sides, Drinks &amp; Combos</h2>
+          <p>Complete your meal with crispy golden sides, handcrafted thick shakes, and value combo boxes.</p>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500&h=360&fit=crop" alt="Loaded Peri-Peri Fries" loading="lazy">
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Crispy Side</span>
+              <h3>Loaded Peri-Peri Fries</h3>
+              <p>Golden hand-cut fries tossed in spicy peri-peri dust with cheese dip.</p>
+              <div class="product-bottom">
+                <span class="price">$4.99</span>
+                <button class="mini-btn" type="button">Add <i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1639024471283-03518883512d?w=500&h=360&fit=crop" alt="Crispy Onion Rings" loading="lazy">
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Crunchy Side</span>
+              <h3>Golden Onion Rings</h3>
+              <p>Thick-cut battered onion rings fried crisp and served with smoky ranch.</p>
+              <div class="product-bottom">
+                <span class="price">$5.49</span>
+                <button class="mini-btn" type="button">Add <i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500&h=360&fit=crop" alt="Classic Chocolate Shake" loading="lazy">
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Thick Shake</span>
+              <h3>Belgian Choco Shake</h3>
+              <p>Velvety dark chocolate shake topped with whipped cream and cocoa nibs.</p>
+              <div class="product-bottom">
+                <span class="price">$5.99</span>
+                <button class="mini-btn" type="button">Add <i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500&h=360&fit=crop" alt="Fresh Mint Mojito" loading="lazy">
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Chilled Drink</span>
+              <h3>Fresh Mint Mojito</h3>
+              <p>Sparkling lime cooler muddled with crushed mint leaves and cane syrup.</p>
+              <div class="product-bottom">
+                <span class="price">$4.49</span>
+                <button class="mini-btn" type="button">Add <i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=500&h=360&fit=crop" alt="House Duo Combo" loading="lazy">
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Value Combo</span>
+              <h3>House Duo Combo</h3>
+              <p>Two signature burgers paired with large fries and two chilled drinks.</p>
+              <div class="product-bottom">
+                <span class="price">$21.99</span>
+                <button class="mini-btn" type="button">Add <i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&h=360&fit=crop" alt="Choco Lava Brownie" loading="lazy">
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Dessert</span>
+              <h3>Choco Lava Brownie</h3>
+              <p>Warm fudgy chocolate brownie with a molten center and vanilla drizzle.</p>
+              <div class="product-bottom">
+                <span class="price">$6.29</span>
+                <button class="mini-btn" type="button">Add <i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      
+      <section class="reviews" id="reviews">
+        <div class="bg-decor" aria-hidden="true">
+          <span class="bg-watermark wm-center">LOVED</span>
+        </div>
+
+        <div class="section-header compact">
+          <span class="tag">Customer Love</span>
+          <h2>Why Foodies Choose Us</h2>
+          <p>Freshly smashed daily, crafted with bold flavors, and rated top across every city we serve.</p>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat-box">
+            <strong>50K+</strong>
+            <span>Burgers Served</span>
+          </div>
+          <div class="stat-box">
+            <strong>4.9<i class="fas fa-star"></i></strong>
+            <span>Average Rating</span>
+          </div>
+          <div class="stat-box">
+            <strong>4</strong>
+            <span>Gujarat Outlets</span>
+          </div>
+          <div class="stat-box">
+            <strong>100%</strong>
+            <span>Fresh Ingredients</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>"The Crispy Paneer Burger and Peri-Peri Fries are unbeatable. Bun is super soft, sauce is spot on, and delivery was piping hot."</p>
+            <div class="review-author">
+              <span class="avatar">RP</span>
+              <div>
+                <h4>Rohan Patel</h4>
+                <span>Ahmedabad</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>"Finally a burger spot in Vadodara that nails the smoky crunch. Ordered the House Duo Combo on Swiggy and finished it in minutes."</p>
+            <div class="review-author">
+              <span class="avatar">NS</span>
+              <div>
+                <h4>Neha Shah</h4>
+                <span>Vadodara</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+            <p>"Great vibe at the Vesu outlet and the Belgian Choco Shake pairs perfectly with the Double Smash Melt. Our weekend go-to place!"</p>
+            <div class="review-author">
+              <span class="avatar">KD</span>
+              <div>
+                <h4>Karan Desai</h4>
+                <span>Surat</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      
+
+      
+
+
+      <section class="delivery-partners" id="delivery">
+        <div class="section-header compact">
+          <span class="tag">Order Online</span>
+          <h2>Our Delivery Partners</h2>
+          <p>Craving a fresh burger at home? Get hot, handcrafted meals delivered straight to your doorstep in minutes.</p>
+        </div>
+
+        <div class="partners-grid">
+          <a href="#" class="partner-card zomato">
+            <div class="partner-badge">
+              <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/zomato.svg" alt="Zomato logo" loading="lazy">
+            </div>
+            <div class="partner-info">
+              <h3>Zomato</h3>
+              <p>Fast doorstep delivery &amp; exclusive app combos</p>
+              <span class="partner-meta"><i class="fas fa-star"></i> 4.6 &bull; 25–30 min</span>
+            </div>
+            <span class="partner-cta">Order on Zomato <i class="fas fa-arrow-right"></i></span>
+          </a>
+
+          <a href="#" class="partner-card swiggy">
+            <div class="partner-badge">
+              <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/swiggy.svg" alt="Swiggy logo" loading="lazy">
+            </div>
+            <div class="partner-info">
+              <h3>Swiggy</h3>
+              <p>Live tracking &amp; late-night burger cravings</p>
+              <span class="partner-meta"><i class="fas fa-star"></i> 4.5 &bull; 20–30 min</span>
+            </div>
+            <span class="partner-cta">Order on Swiggy <i class="fas fa-arrow-right"></i></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="outlets" id="outlets">
+        <div class="bg-decor" aria-hidden="true">
+          <span class="bg-watermark wm-right">OUTLETS</span>
+        </div>
+
+        <div class="section-header compact">
+          <span class="tag">Find Us</span>
+          <h2>Our Outlets</h2>
+          <p>Visit your nearest Burger House across Gujarat for dine-in, takeaway, and fresh-off-the-grill burgers.</p>
+        </div>
+
+        <div class="outlets-grid">
+          <article class="outlet-card">
+            <div class="outlet-top">
+              <span class="outlet-city"><i class="fas fa-map-marker-alt"></i> Ahmedabad</span>
+              <span class="outlet-status">Open Now</span>
+            </div>
+            <h3>Sindhu Bhavan Road</h3>
+            <p class="outlet-addr">Shop 14, Mondeal Heights, Sindhu Bhavan Rd, Bodakdev, Ahmedabad, GJ 380054</p>
+            <div class="outlet-meta">
+              <span><i class="far fa-clock"></i> 11:00 AM – 11:30 PM</span>
+              <span><i class="fas fa-phone-alt"></i> +91 98250 11223</span>
+            </div>
+            <a href="#" class="card-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+          </article>
+
+          <article class="outlet-card">
+            <div class="outlet-top">
+              <span class="outlet-city"><i class="fas fa-map-marker-alt"></i> Vadodara</span>
+              <span class="outlet-status">Open Now</span>
+            </div>
+            <h3>Alkapuri Square</h3>
+            <p class="outlet-addr">Ground Floor, RC Dutt Road, Near Alkapuri Arcade, Vadodara, GJ 390007</p>
+            <div class="outlet-meta">
+              <span><i class="far fa-clock"></i> 11:00 AM – 11:00 PM</span>
+              <span><i class="fas fa-phone-alt"></i> +91 98250 44556</span>
+            </div>
+            <a href="#" class="card-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+          </article>
+
+          <article class="outlet-card">
+            <div class="outlet-top">
+              <span class="outlet-city"><i class="fas fa-map-marker-alt"></i> Surat</span>
+              <span class="outlet-status">Open Now</span>
+            </div>
+            <h3>Vesu High Street</h3>
+            <p class="outlet-addr">Unit 8, SNS Atria, University Road, Vesu, Surat, GJ 395007</p>
+            <div class="outlet-meta">
+              <span><i class="far fa-clock"></i> 11:30 AM – 11:30 PM</span>
+              <span><i class="fas fa-phone-alt"></i> +91 98250 77889</span>
+            </div>
+            <a href="#" class="card-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+          </article>
+
+          <article class="outlet-card">
+            <div class="outlet-top">
+              <span class="outlet-city"><i class="fas fa-map-marker-alt"></i> Rajkot</span>
+              <span class="outlet-status">Open Now</span>
+            </div>
+            <h3>Kalawad Road</h3>
+            <p class="outlet-addr">Plot 22, Crystal Plaza, Near Kotecha Chowk, Kalawad Rd, Rajkot, GJ 360005</p>
+            <div class="outlet-meta">
+              <span><i class="far fa-clock"></i> 11:00 AM – 11:00 PM</span>
+              <span><i class="fas fa-phone-alt"></i> +91 98250 33445</span>
+            </div>
+            <a href="#" class="card-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="reservation" id="contact">
+        <div class="reservation-content">
+          <h2 class="title">Reservation</h2>
+          <h3 class="subtitle">Book Your Table</h3>
+          <form class="booking-form">
+            <div class="form-row">
+              <input type="text" placeholder="Full Name" required>
+              <input type="email" placeholder="Email Address" required>
+            </div>
+            <div class="form-row">
+              <input type="date" required>
+              <input type="time" required>
+            </div>
+            <div class="form-row">
+              <input type="number" placeholder="No. of People" min="1" max="10" required>
+              <button type="submit" class="find-table-btn">Find a Table</button>
+            </div>
+          </form>
+        </div>
+      </section>
+      
+
+      <footer>
+        <div class="footer-content">
+          <div class="footer-logo">
+     <h1 class="brand-name">Burger House</h1>
+            <p>Serving the best burgers in town since 2010. Quality ingredients, passionate cooking, and satisfied customers.</p>
+          </div>
+          <div class="footer-contact">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>123 Burger Street, Food City, FC 12345</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>info@burgerhouse.com</span>
+            </div>
+          </div>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; Copyright 2024 Burger House. All Rights Reserved</p>
+        </div>
+      </footer>
+    </div>
+    <script defer src="assets/js/main.js"></script>
+<!-- jQuery (required for Slick) -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Slick JS -->
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  </body>
+</html>
